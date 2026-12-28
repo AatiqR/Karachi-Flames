@@ -179,6 +179,7 @@ const categories: Category[] = [
    MENU DATA
    ========================================================= */
 
+
 const mainMenu: MenuItem[] = [
   /* =========================
      ROLLS
@@ -194,22 +195,20 @@ const mainMenu: MenuItem[] = [
     imageAlt: "Beef Bihari Kabab Roll",
     featured: true,
   },
-
   {
     name: "Chicken Tikka Boti Roll",
     description:
       "Flaky paratha, chicken tikka boti, red onions, and your choice of chutney or mayo-garlic sauce.",
-    price: "$11.99",
+    price: "$12.99",
     category: "Rolls",
     imagePath: "/menu.jpg",
     imageAlt: "Chicken Tikka Boti Roll",
   },
-
   {
     name: "Chicken Malai Boti Roll",
     description:
       "Flaky paratha, chicken malai boti, red onions, and your choice of chutney or mayo-garlic sauce.",
-    price: "$11.99",
+    price: "$12.99",
     category: "Rolls",
     imagePath: "/menu.jpg",
     imageAlt: "Chicken Malai Boti Roll",
@@ -223,21 +222,29 @@ const mainMenu: MenuItem[] = [
     name: "KF Flame House Burger",
     description:
       "Potato bun, smashed beef patty, chopped jalapeños, white cheddar, pineapple, pickles, and KF Flame House sauce.",
-    price: "$11.99",
+    price: "$10.99",
     category: "Burgers",
     imagePath: "/menu.jpg",
     imageAlt: "KF Flame House Burger",
     featured: true,
   },
-
   {
     name: "Classic Smash Burger",
     description:
       "Potato bun, smashed beef patty, white cheddar, KF mild white sauce, pickles, jalapeños, lettuce, and red onions.",
-    price: "$9.99",
+    price: "$8.99",
     category: "Burgers",
     imagePath: "/menu.jpg",
     imageAlt: "Classic Smash Burger",
+  },
+  {
+    name: "Chicken Zinger Burger",
+    description:
+      "Crispy Karachi-style chicken zinger in a soft potato bun with mayonnaise and chili garlic sauce.",
+    price: "$9.99",
+    category: "Burgers",
+    imagePath: "/menu.jpg",
+    imageAlt: "Chicken Zinger Burger",
   },
 
   /* =========================
@@ -254,11 +261,10 @@ const mainMenu: MenuItem[] = [
     imageAlt: "Karachi Chicken Biryani",
     featured: true,
   },
-
   {
     name: "Karachi Beef Biryani",
     description:
-      "Spiced sela rice, boneless beef and authentic Karachi-Style Flavor",
+      "Spiced sela rice, boneless beef, and authentic Karachi-style flavor.",
     price: "$16.99",
     category: "Biryani",
     imagePath: "/menu.jpg",
@@ -266,17 +272,35 @@ const mainMenu: MenuItem[] = [
   },
 
   /* =========================
-     BBQ
+     BBQ & FRIED SPECIALTIES
      ========================= */
 
   {
     name: "Chicken Tikka (Leg)",
     description:
       "Juicy fire-grilled chicken leg marinated in traditional Karachi-style spices.",
-    price: "$4.99",
+    price: "$5.99",
     category: "BBQ",
     imagePath: "/menu.jpg",
     imageAlt: "Chicken Tikka Leg",
+  },
+  {
+    name: "Karachi-Style Finger Fish Fry",
+    description:
+      "Crispy fried fish prepared with authentic Karachi-style spices and served with signature spicy chutney.",
+    price: "$12.99",
+    category: "BBQ",
+    imagePath: "/menu.jpg",
+    imageAlt: "Karachi-Style Finger Fish Fry",
+  },
+  {
+    name: "BBQ Chicken Pulled Sliders (3 Pieces)",
+    description:
+      "Soft garlic-parmesan slider buns brushed with butter and filled with tender, smoky BBQ pulled chicken.",
+    price: "$12.00",
+    category: "BBQ",
+    imagePath: "/menu.jpg",
+    imageAlt: "BBQ Chicken Pulled Sliders",
   },
 
   /* =========================
@@ -284,17 +308,16 @@ const mainMenu: MenuItem[] = [
      ========================= */
 
   {
-    name: "Biscoff Mango Mousse",
+    name: "Biscoff Mango Mousse Cup",
     description:
-      "Biscoff crumbles, creamy mango mousse, mango chunks, and mango syrup.",
+      "Biscoff crumbles, creamy mango mousse, fresh mango chunks, and mango syrup.",
     price: "$4.99",
     category: "Desserts",
     imagePath: "/menu.jpg",
     imageAlt: "Biscoff Mango Mousse",
   },
-
   {
-    name: "Chocolate Mousse",
+    name: "Chocolate Mousse Cup",
     description:
       "Chocolate cake, creamy chocolate mousse, chocolate syrup, and chocolate chips.",
     price: "$4.99",
@@ -304,16 +327,70 @@ const mainMenu: MenuItem[] = [
   },
 
   /* =========================
+     SIDES & EXTRAS
+     ========================= */
+
+  {
+    name: "Paratha",
+    description:
+      "Flaky, golden paratha, perfect alongside Karachi-style BBQ and fried specialties.",
+    price: "$2.00",
+    category: "Sides",
+    imagePath: "/menu.jpg",
+    imageAlt: "Paratha",
+  },
+  {
+    name: "Onion Rings",
+    description: "Crispy, golden-fried onion rings.",
+    price: "$1.99",
+    category: "Sides",
+    imagePath: "/menu.jpg",
+    imageAlt: "Onion Rings",
+  },
+  {
+    name: "Fries",
+    description: "Crispy, golden French fries.",
+    price: "$3.99",
+    category: "Sides",
+    imagePath: "/menu.jpg",
+    imageAlt: "Fries",
+  },
+  {
+    name: "Chutney",
+    description: "Our signature spicy chutney.",
+    price: "$0.99",
+    category: "Sides",
+    imagePath: "/menu.jpg",
+    imageAlt: "Signature Chutney",
+  },
+
+  /* =========================
      DRINKS
      ========================= */
 
   {
     name: "Soda",
-    description: "Sprite, Pepsi, or Orange.",
+    description: "Choice of Pepsi, Sprite, or Orange Soda.",
     price: "$2.50",
     category: "Drinks",
     imagePath: "/menu.jpg",
-    imageAlt: "Chilled soda",
+    imageAlt: "Soft Drinks",
+  },
+  {
+    name: "KF Mango Fizz",
+    description: "Refreshing mango-flavored fizzy drink.",
+    price: "$4.99",
+    category: "Drinks",
+    imagePath: "/menu.jpg",
+    imageAlt: "KF Mango Fizz",
+  },
+  {
+    name: "Bottled Water",
+    description: "Refreshing bottled drinking water.",
+    price: "$2.00",
+    category: "Drinks",
+    imagePath: "/menu.jpg",
+    imageAlt: "Bottled Water",
   },
 ];
 

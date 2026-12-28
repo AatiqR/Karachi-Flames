@@ -423,6 +423,7 @@ export default function KarachiFlamesHero({
   );
 
   return (
+    <>
     <section
       id="hero"
       aria-label="Karachi Flames"
@@ -757,23 +758,31 @@ export default function KarachiFlamesHero({
               className="kf-logo-glow absolute left-1/2 top-1/2 h-[190px] w-[300px] -translate-x-1/2 -translate-y-[63%] rounded-full bg-[radial-gradient(ellipse,rgba(224,138,43,0.20),transparent_68%)] blur-2xl sm:h-[240px] sm:w-[420px] lg:h-[290px] lg:w-[540px]"
             />
 
-            <div className="kf-logo-reveal relative h-[195px] w-[min(88vw,540px)] sm:h-[225px] sm:w-[min(80vw,610px)] md:h-[260px] md:w-[min(72vw,680px)] lg:h-[310px] lg:w-[min(64vw,760px)] xl:h-[345px] xl:w-[min(60vw,830px)]">
+            <div className="kf-logo-reveal relative h-[220px] w-[min(94vw,620px)] sm:h-[260px] sm:w-[min(88vw,700px)] md:h-[300px] md:w-[min(80vw,790px)] lg:h-[350px] lg:w-[min(72vw,900px)] xl:h-[390px] xl:w-[min(68vw,980px)]">
               <Image
                 src={logoSrc}
                 alt="Karachi Flames"
                 fill
                 priority
                 quality={100}
-                sizes="(max-width: 640px) 88vw, (max-width: 768px) 80vw, (max-width: 1024px) 72vw, (max-width: 1280px) 64vw, 60vw"
+                sizes="(max-width: 640px) 94vw, (max-width: 768px) 88vw, (max-width: 1024px) 80vw, (max-width: 1280px) 72vw, 68vw"
                 className="object-contain drop-shadow-[0_8px_30px_rgba(0,0,0,0.75)]"
               />
             </div>
 
-            <div className="kf-logo-reveal mt-1.5 sm:mt-2 lg:mt-2.5">
+            <div className="kf-logo-reveal mt-2 flex w-full flex-col items-center justify-center gap-3 sm:mt-3 sm:flex-row sm:gap-4">
+              <Link
+                href="/menu"
+                className="order-2 group inline-flex min-h-[54px] min-w-[142px] items-center justify-center gap-2 rounded-full border border-white/45 bg-black/45 px-8 font-sans text-[11.5px] font-bold uppercase tracking-[0.20em] text-[#F5F1E8] shadow-[0_8px_28px_rgba(0,0,0,0.25)] backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#F0A040] hover:bg-white/10 hover:text-[#F0A040] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E08A2B] active:scale-[0.97] sm:min-h-[57px] sm:min-w-[160px] sm:px-10 sm:text-[12.5px]"
+              >
+                Menu
+                <Arrow className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+              </Link>
+
               {isInPageAnchor(primaryCtaHref) ? (
                 <a
                   href={primaryCtaHref}
-                  className="kf-btn-glow group relative inline-flex min-h-[54px] items-center justify-center gap-3 overflow-hidden rounded-full px-9 font-sans text-[11.5px] font-bold uppercase tracking-[0.23em] text-[#F5F1E8] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-[1.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E08A2B] active:scale-[0.97] sm:min-h-[57px] sm:px-11 sm:text-[12.5px]"
+                  className="kf-btn-glow order-1 group relative inline-flex min-h-[54px] min-w-[160px] items-center justify-center gap-3 overflow-hidden rounded-full px-8 font-sans text-[11.5px] font-bold uppercase tracking-[0.20em] text-[#F5F1E8] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-[1.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E08A2B] active:scale-[0.97] sm:min-h-[57px] sm:min-w-[180px] sm:px-10 sm:text-[12.5px]"
                   style={{
                     background:
                       "linear-gradient(180deg, #F09030 0%, #D4600E 45%, #B83D08 100%)",
@@ -786,7 +795,7 @@ export default function KarachiFlamesHero({
               ) : (
                 <Link
                   href={primaryCtaHref}
-                  className="kf-btn-glow group relative inline-flex min-h-[54px] items-center justify-center gap-3 overflow-hidden rounded-full px-9 font-sans text-[11.5px] font-bold uppercase tracking-[0.23em] text-[#F5F1E8] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-[1.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E08A2B] active:scale-[0.97] sm:min-h-[57px] sm:px-11 sm:text-[12.5px]"
+                  className="kf-btn-glow order-1 group relative inline-flex min-h-[54px] min-w-[160px] items-center justify-center gap-3 overflow-hidden rounded-full px-8 font-sans text-[11.5px] font-bold uppercase tracking-[0.20em] text-[#F5F1E8] transition-all duration-300 ease-out hover:-translate-y-0.5 hover:scale-[1.04] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#E08A2B] active:scale-[0.97] sm:min-h-[57px] sm:min-w-[180px] sm:px-10 sm:text-[12.5px]"
                   style={{
                     background:
                       "linear-gradient(180deg, #F09030 0%, #D4600E 45%, #B83D08 100%)",
@@ -1006,6 +1015,85 @@ export default function KarachiFlamesHero({
         </div>
       )}
     </section>
+
+    {/* HOURS & LOCATION */}
+    <section
+      id="hours-location"
+      aria-labelledby="hours-location-title"
+      className="relative overflow-hidden bg-[#080808] py-14 text-white sm:py-16 lg:py-20"
+    >
+      {/* Ambient glow matches the site footer */}
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="absolute left-1/2 top-0 h-72 w-[min(560px,90vw)] -translate-x-1/2 rounded-full bg-[#c75a24]/10 blur-3xl" />
+      </div>
+
+      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
+        <div className="mb-8 text-center sm:mb-10">
+          <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-[#d76a2c]">
+            Karachi Flames
+          </p>
+          <h2
+            id="hours-location-title"
+            className="mt-2 text-3xl font-black tracking-[-0.035em] text-white sm:text-4xl"
+          >
+            Visit Us
+          </h2>
+          <p className="mx-auto mt-3 max-w-xl text-sm leading-6 text-white/55 sm:text-base">
+            Freshly prepared Karachi-style favorites, served hot. We look forward to seeing you.
+          </p>
+        </div>
+
+        <div className="grid gap-8 border-y border-white/10 py-8 sm:grid-cols-2 sm:gap-10 sm:py-10 lg:grid-cols-[1fr_1fr] lg:gap-16">
+          {/* HOURS */}
+          <div className="mx-auto w-full max-w-md text-center sm:mx-0 sm:text-left">
+            <h3 className="text-2xl font-black tracking-[-0.02em] text-[#e87636] sm:text-[26px]">
+              Hours
+            </h3>
+            <dl className="mt-4 space-y-3 text-sm leading-6 text-white/70 sm:text-[15px]">
+              <div className="flex items-center justify-between gap-4 border-b border-white/[0.07] pb-3">
+                <dt className="font-bold text-white">Monday – Thursday</dt>
+                <dd>Closed</dd>
+              </div>
+              <div className="flex items-center justify-between gap-4 border-b border-white/[0.07] pb-3">
+                <dt className="font-bold text-white">Friday – Saturday</dt>
+                <dd>4 PM – 12 AM</dd>
+              </div>
+              <div className="flex items-center justify-between gap-4">
+                <dt className="font-bold text-white">Sunday</dt>
+                <dd>4 PM – 11 PM</dd>
+              </div>
+            </dl>
+          </div>
+
+          {/* LOCATION */}
+          <div className="mx-auto w-full max-w-md text-center sm:mx-0 sm:text-left">
+            <h3 className="text-2xl font-black tracking-[-0.02em] text-[#e87636] sm:text-[26px]">
+              Location
+            </h3>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=8411%20Baltimore%20National%20Pike%2C%20Ellicott%20City%2C%20MD%2C%2021043"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group mt-4 inline-block text-sm leading-7 text-white/70 transition-colors duration-300 hover:text-white sm:text-[15px]"
+            >
+              <span className="block font-semibold text-white">
+                8411 Baltimore National Pike
+              </span>
+              <span className="block">Ellicott City, MD 21043</span>
+              <span className="mt-2 inline-flex items-center justify-center gap-1.5 text-xs font-bold uppercase tracking-[0.1em] text-[#d76a2c] transition-colors duration-300 group-hover:text-[#e87636] sm:justify-start">
+                Get directions
+                <Arrow className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-1" />
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <p className="pt-6 text-center text-[10px] font-semibold uppercase tracking-[0.16em] text-white/35">
+          8411 Baltimore National Pike · Ellicott City, MD 21043
+        </p>
+      </div>
+    </section>
+    </>
   );
 }
 
