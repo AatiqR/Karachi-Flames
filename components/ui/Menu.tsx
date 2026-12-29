@@ -10,6 +10,7 @@ type Category =
   | "Burgers"
   | "Biryani"
   | "BBQ"
+  | "Sides"
   | "Platter"
   | "Desserts"
   | "Drinks";
@@ -170,6 +171,7 @@ const categories: Category[] = [
   "Burgers",
   "Biryani",
   "BBQ",
+  "Sides",
   "Platter",
   "Desserts",
   "Drinks",
@@ -1280,4 +1282,4 @@ export default function MenuPage() {
 
     </main>
   );
-}
+}n
