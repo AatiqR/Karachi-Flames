@@ -1282,4 +1282,4 @@ export default function MenuPage() {
 
     </main>
   );
-}n
+}
