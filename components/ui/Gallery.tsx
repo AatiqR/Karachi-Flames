@@ -34,7 +34,7 @@ const socialLinks = {
 };
 
 const imagePaths = {
-  logo: "/logo.png",
+  logo: "/logo.webp",
 };
 
 type MediaCategory =
@@ -75,7 +75,7 @@ type GalleryItem = {
 const galleryItems: readonly GalleryItem[] = [
   {
     id: "popup-01",
-    src: "/hero.jpg",
+    src: "/hero.webp",
     alt: "Karachi Flames pop-up grill set up at an outdoor event",
     title: "Wherever The Fire Goes",
     eyebrow: "Pop-Ups / On location",
@@ -88,7 +88,7 @@ const galleryItems: readonly GalleryItem[] = [
   },
   {
     id: "popup-02",
-    src: "/about.jpg",
+    src: "/about.webp",
     alt: "A crowd gathered at a Karachi Flames pop-up",
     title: "Drawing The Crowd",
     eyebrow: "Pop-Ups / Street-side heat",
@@ -101,7 +101,7 @@ const galleryItems: readonly GalleryItem[] = [
   },
   {
     id: "private-01",
-    src: "/menu2.jpg",
+    src: "/menu2.webp",
     alt: "A private Karachi Flames dinner event setting",
     title: "An Evening, Reserved",
     eyebrow: "Private Events / Just for your guests",
@@ -114,7 +114,7 @@ const galleryItems: readonly GalleryItem[] = [
   },
   {
     id: "private-02",
-    src: "/menu1.jpg",
+    src: "/menu1.webp",
     alt: "A set table at a Karachi Flames private event",
     title: "The Table Is Set",
     eyebrow: "Private Events / Details that matter",
@@ -127,7 +127,7 @@ const galleryItems: readonly GalleryItem[] = [
   },
   {
     id: "catering-01",
-    src: "/about.jpg",
+    src: "/about.webp",
     alt: "A full Karachi Flames catering spread",
     title: "Fed, Properly",
     eyebrow: "Catering / Built for the whole crowd",
@@ -140,7 +140,7 @@ const galleryItems: readonly GalleryItem[] = [
   },
   {
     id: "catering-02",
-    src: "/menu1.jpg",
+    src: "/menu1.webp",
     alt: "Catering trays of Karachi Flames food ready to serve",
     title: "Trays Ready To Travel",
     eyebrow: "Catering / Straight from the flame",
@@ -153,7 +153,7 @@ const galleryItems: readonly GalleryItem[] = [
   },
   {
     id: "truck-01",
-    src: "/menu.jpg",
+    src: "/menu.webp",
     alt: "The Karachi Flames food truck parked and serving",
     title: "Find The Truck",
     eyebrow: "Food Truck Location / Follow the smoke",
@@ -166,7 +166,7 @@ const galleryItems: readonly GalleryItem[] = [
   },
   {
     id: "truck-02",
-    src: "/about.jpg",
+    src: "/about.webp",
     alt: "Guests lined up at the Karachi Flames food truck window",
     title: "Parked And Ready",
     eyebrow: "Food Truck Location / Wherever we roll up",
@@ -1197,7 +1197,7 @@ export default function GalleryPage() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/logo.png"
+                src="/logo.webp"
                 alt="Karachi Flames"
                 className="h-full w-full object-contain"
               />
@@ -1433,7 +1433,7 @@ export default function GalleryPage() {
             <span className="relative h-8 w-10 shrink-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/halal.png"
+                src="/halal.webp"
                 alt=""
                 className="h-full w-full object-contain"
               />

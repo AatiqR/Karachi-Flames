@@ -31,8 +31,8 @@ type MenuItem = {
    ========================================================= */
 
 const imagePaths = {
-  logo: "/logo.png",
-  halal: "/halal.png",
+  logo: "/logo.webp",
+  halal: "/halal.webp",
 };
 
 const navigation = [
@@ -193,7 +193,7 @@ const mainMenu: MenuItem[] = [
       "Flaky paratha, beef bihari kabab, red onions, and your choice of chutney or mayo-garlic sauce.",
     price: "$13.99",
     category: "Rolls",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Beef Bihari Kabab Roll",
     featured: true,
   },
@@ -203,7 +203,7 @@ const mainMenu: MenuItem[] = [
       "Flaky paratha, chicken tikka boti, red onions, and your choice of chutney or mayo-garlic sauce.",
     price: "$12.99",
     category: "Rolls",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Chicken Tikka Boti Roll",
   },
   {
@@ -212,7 +212,7 @@ const mainMenu: MenuItem[] = [
       "Flaky paratha, chicken malai boti, red onions, and your choice of chutney or mayo-garlic sauce.",
     price: "$12.99",
     category: "Rolls",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Chicken Malai Boti Roll",
   },
 
@@ -226,7 +226,7 @@ const mainMenu: MenuItem[] = [
       "Potato bun, smashed beef patty, chopped jalapeños, white cheddar, pineapple, pickles, and KF Flame House sauce.",
     price: "$10.99",
     category: "Burgers",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "KF Flame House Burger",
     featured: true,
   },
@@ -236,7 +236,7 @@ const mainMenu: MenuItem[] = [
       "Potato bun, smashed beef patty, white cheddar, KF mild white sauce, pickles, jalapeños, lettuce, and red onions.",
     price: "$8.99",
     category: "Burgers",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Classic Smash Burger",
   },
   {
@@ -245,7 +245,7 @@ const mainMenu: MenuItem[] = [
       "Crispy Karachi-style chicken zinger in a soft potato bun with mayonnaise and chili garlic sauce.",
     price: "$9.99",
     category: "Burgers",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Chicken Zinger Burger",
   },
 
@@ -259,7 +259,7 @@ const mainMenu: MenuItem[] = [
       "Spiced basmati rice, chicken, potato, and unmistakable Karachi-style flavor.",
     price: "$14.99",
     category: "Biryani",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Karachi Chicken Biryani",
     featured: true,
   },
@@ -269,7 +269,7 @@ const mainMenu: MenuItem[] = [
       "Spiced sela rice, boneless beef, and authentic Karachi-style flavor.",
     price: "$16.99",
     category: "Biryani",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Karachi Beef Biryani",
   },
 
@@ -283,7 +283,7 @@ const mainMenu: MenuItem[] = [
       "Juicy fire-grilled chicken leg marinated in traditional Karachi-style spices.",
     price: "$5.99",
     category: "BBQ",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Chicken Tikka Leg",
   },
   {
@@ -292,7 +292,7 @@ const mainMenu: MenuItem[] = [
       "Crispy fried fish prepared with authentic Karachi-style spices and served with signature spicy chutney.",
     price: "$12.99",
     category: "BBQ",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Karachi-Style Finger Fish Fry",
   },
   {
@@ -301,7 +301,7 @@ const mainMenu: MenuItem[] = [
       "Soft garlic-parmesan slider buns brushed with butter and filled with tender, smoky BBQ pulled chicken.",
     price: "$12.00",
     category: "BBQ",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "BBQ Chicken Pulled Sliders",
   },
 
@@ -315,7 +315,7 @@ const mainMenu: MenuItem[] = [
       "Biscoff crumbles, creamy mango mousse, fresh mango chunks, and mango syrup.",
     price: "$4.99",
     category: "Desserts",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Biscoff Mango Mousse",
   },
   {
@@ -324,7 +324,7 @@ const mainMenu: MenuItem[] = [
       "Chocolate cake, creamy chocolate mousse, chocolate syrup, and chocolate chips.",
     price: "$4.99",
     category: "Desserts",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Chocolate Mousse",
   },
 
@@ -338,7 +338,7 @@ const mainMenu: MenuItem[] = [
       "Flaky, golden paratha, perfect alongside Karachi-style BBQ and fried specialties.",
     price: "$2.00",
     category: "Sides",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Paratha",
   },
   {
@@ -346,7 +346,7 @@ const mainMenu: MenuItem[] = [
     description: "Crispy, golden-fried onion rings.",
     price: "$1.99",
     category: "Sides",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Onion Rings",
   },
   {
@@ -354,7 +354,7 @@ const mainMenu: MenuItem[] = [
     description: "Crispy, golden French fries.",
     price: "$3.99",
     category: "Sides",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Fries",
   },
   {
@@ -362,7 +362,7 @@ const mainMenu: MenuItem[] = [
     description: "Our signature spicy chutney.",
     price: "$0.99",
     category: "Sides",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Signature Chutney",
   },
 
@@ -375,7 +375,7 @@ const mainMenu: MenuItem[] = [
     description: "Choice of Pepsi, Sprite, or Orange Soda.",
     price: "$2.50",
     category: "Drinks",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Soft Drinks",
   },
   {
@@ -383,7 +383,7 @@ const mainMenu: MenuItem[] = [
     description: "Refreshing mango-flavored fizzy drink.",
     price: "$4.99",
     category: "Drinks",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "KF Mango Fizz",
   },
   {
@@ -391,7 +391,7 @@ const mainMenu: MenuItem[] = [
     description: "Refreshing bottled drinking water.",
     price: "$2.00",
     category: "Drinks",
-    imagePath: "/menu.jpg",
+    imagePath: "/menu.webp",
     imageAlt: "Bottled Water",
   },
 ];
@@ -1015,7 +1015,7 @@ export default function MenuPage() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/logo.png"
+                src="/logo.webp"
                 alt="Karachi Flames"
                 className="h-full w-full object-contain"
               />
@@ -1232,7 +1232,7 @@ export default function MenuPage() {
             <span className="relative h-8 w-10 shrink-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/halal.png"
+                src="/halal.webp"
                 alt=""
                 className="h-full w-full object-contain"
               />

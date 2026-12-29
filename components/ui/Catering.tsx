@@ -5,9 +5,9 @@ import Image from "next/image";
 import Link from "next/link";
 
 const imagePaths = {
-  hero: "/hero.jpg",
-  halal: "/halal.png",
-  logo: "/logo.png",
+  hero: "/hero.webp",
+  halal: "/halal.webp",
+  logo: "/logo.webp",
 };
 
 const navigation = [

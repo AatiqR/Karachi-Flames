@@ -9,8 +9,8 @@ import { useEffect, useState } from "react";
    ========================================================= */
 
 const imagePaths = {
-  logo: "/logo.png",
-  halal: "/halal.png",
+  logo: "/logo.webp",
+  halal: "/halal.webp",
 };
 
 /* =========================================================

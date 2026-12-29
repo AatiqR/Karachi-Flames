@@ -41,7 +41,7 @@ const location: SimpleLocation = {
  * Add your real halal logo path here when ready.
  * Example:
  *
- * const halalLogoSrc = "/halal-logo.png";
+ * const halalLogoSrc = "/halal-logo.webp";
  */
 const halalLogoSrc: string | null = null;
 
@@ -415,7 +415,7 @@ export default function LocationsPage() {
             className="relative z-[130] block h-[92px] w-[275px] shrink-0 overflow-visible sm:h-[104px] sm:w-[310px] lg:h-[116px] lg:w-[360px] xl:h-[124px] xl:w-[390px]"
           >
             <Image
-              src="/logo.png"
+              src="/logo.webp"
               alt="Karachi Flames"
               fill
               priority
@@ -775,7 +775,7 @@ export default function LocationsPage() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/logo.png"
+          src="/logo.webp"
           alt="Karachi Flames"
           className="h-full w-full object-contain"
         />
@@ -955,7 +955,7 @@ export default function LocationsPage() {
     <div className="mt-10 flex items-center justify-center gap-3 border-t border-dashed border-white/15 pt-8 text-center text-[10px] font-bold uppercase tracking-[0.15em] text-white/70 sm:justify-start sm:text-left">
       <span className="relative h-8 w-10 shrink-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/halal.png" alt="" className="h-full w-full object-contain" />
+        <img src="/halal.webp" alt="" className="h-full w-full object-contain" />
       </span>
       100% Hand-Slaughtered Zabiha Halal
     </div>

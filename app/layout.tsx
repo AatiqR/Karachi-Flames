@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-
+import StickyOrderButton from "@/components/ui/StickyOrderButton"; 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -47,11 +47,11 @@ export const metadata: Metadata = {
   // actual files should live.
   icons: {
     icon: [
-      { url: "/logo.png", sizes: "any" },
-      { url: "/logo.png", type: "image/png", sizes: "512x512" },
+      { url: "/logo.webp", sizes: "any" },
+      { url: "/logo.webp", type: "image/webp", sizes: "512x512" },
     ],
-    shortcut: "/logo.png",
-    apple: "/logo.png",
+    shortcut: "/logo.webp",
+    apple: "/logo.webp",
   },
   manifest: "/site.webmanifest",
 
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     description: SITE_DESCRIPTION,
     images: [
       {
-        url: "/logo.png", // 1200x630 recommended
+        url: "/logo.webp", // 1200x630 recommended
         width: 1200,
         height: 630,
         alt: "Karachi Flames — Authentic Charcoal BBQ",
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Karachi Flames | Authentic Charcoal BBQ, Zabiha Halal",
     description: SITE_DESCRIPTION,
-    images: ["/logo.png"],
+    images: ["/logo.webp"],
   },
 
   robots: {
@@ -103,7 +103,10 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+<StickyOrderButton />
+      </body>
     </html>
   );
 }

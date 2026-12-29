@@ -5,14 +5,14 @@ import Image from "next/image";
 import Link from "next/link";
 
 const imagePaths = {
-  hero: "/hero.jpg",
-  story: "/about.jpg",
+  hero: "/hero.webp",
+  story: "/about.webp",
   // Add real photos for the "photo space" grid below once available.
-  storyGalleryOne: "/menu.jpg",
-  storyGalleryTwo: "/menu1.jpg",
-  storyGalleryThree: "/menu2.jpg",
-  halal: "/halal.png",
-  logo: "/logo.png",
+  storyGalleryOne: "/menu.webp",
+  storyGalleryTwo: "/menu1.webp",
+  storyGalleryThree: "/menu2.webp",
+  halal: "/halal.webp",
+  logo: "/logo.webp",
 };
 
 const navigation = [
@@ -602,7 +602,7 @@ export default function AboutUsPage() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/logo.png"
+          src="/logo.webp"
           alt="Karachi Flames"
           className="h-full w-full object-contain"
         />
@@ -782,7 +782,7 @@ export default function AboutUsPage() {
     <div className="mt-10 flex items-center justify-center gap-3 border-t border-dashed border-white/15 pt-8 text-center text-[10px] font-bold uppercase tracking-[0.15em] text-white/70 sm:justify-start sm:text-left">
       <span className="relative h-8 w-10 shrink-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/halal.png" alt="" className="h-full w-full object-contain" />
+        <img src="/halal.webp" alt="" className="h-full w-full object-contain" />
       </span>
       100% Hand-Slaughtered Zabiha Halal
     </div>

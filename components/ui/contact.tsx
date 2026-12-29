@@ -89,7 +89,7 @@ const socialLinks = {
 };
 
 const imagePaths = {
-  logo: "/logo.png",
+  logo: "/logo.webp",
 };
 
 type FieldName = "name" | "phone" | "email" | "message";
@@ -669,7 +669,7 @@ export default function ContactPage() {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src="/logo.png"
+          src="/logo.webp"
           alt="Karachi Flames"
           className="h-full w-full object-contain"
         />
@@ -849,7 +849,7 @@ export default function ContactPage() {
     <div className="mt-10 flex items-center justify-center gap-3 border-t border-dashed border-white/15 pt-8 text-center text-[10px] font-bold uppercase tracking-[0.15em] text-white/70 sm:justify-start sm:text-left">
       <span className="relative h-8 w-10 shrink-0">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/halal.png" alt="" className="h-full w-full object-contain" />
+        <img src="/halal.webp" alt="" className="h-full w-full object-contain" />
       </span>
       100% Hand-Slaughtered Zabiha Halal
     </div>
