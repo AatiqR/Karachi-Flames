@@ -11,7 +11,7 @@ export default function StickyOrderButton() {
       rel="noopener noreferrer"
       aria-label="Order Now"
       className="
-        fixed right-3 top-1/2 -translate-y-1/2
+        fixed right-3 top-1/2 -translate-y-n1/2
         z-[90] lg:hidden
         flex items-center gap-2
         rounded-full
