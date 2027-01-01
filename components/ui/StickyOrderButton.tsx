@@ -6,7 +6,7 @@ import { FaFire } from "react-icons/fa6";
 export default function StickyOrderButton() {
   return (
     <a
-      href="https://order.toasttab.com/online/karachi-flames-6096-ponhill-dr"
+      href="https://order.toasttab.com/online/karachi-flames"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Order Now"

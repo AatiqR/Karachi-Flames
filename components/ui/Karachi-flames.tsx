@@ -250,7 +250,7 @@ function MobileMenuIcon({ open }: { open: boolean }) {
 export default function KarachiFlamesHero({
   navLinks = DEFAULT_NAV,
   primaryCtaLabel = "Order Now",
-  primaryCtaHref = "https://order.toasttab.com/online/karachi-flames-6096-ponhill-dr",
+  primaryCtaHref = "https://order.toasttab.com/online/karachi-flames",
   halalText = "100% Zabiha Halal",
   socialLinks = DEFAULT_SOCIALS,
   logoSrc = "/logo.webp",
